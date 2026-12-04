@@ -1,12 +1,12 @@
 <div align="center">
 
-# ZYBERLANE XR
+# ZYBERLANE PRISM
 
-### Your world. Your screen.
+### A new dimension of viewing.
 
 Immersive web experiences and extended reality experiments, an experiment by Zyberlane.
 
-[Live Experience](https://zyberlane-xr.vercel.app/) ·
+[Live Experience](https://zyberlane-prism.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
 </div>
@@ -17,13 +17,13 @@ Immersive web experiences and extended reality experiments, an experiment by Zyb
 
 ## Overview
 
-Zyberlane XR is a privacy-first browser video player for normal, 180 degree and 360 degree videos. It offers stereoscopic modes, phone motion viewing and experimental motion tracking. The site states no account is needed and no upload happens.
+Zyberlane Prism is a privacy-first browser video player for normal, 180 degree and 360 degree videos. It offers stereoscopic modes, phone motion viewing and experimental motion tracking. The site states no account is needed and no upload happens.
 
 ## Project Details
 
 | | |
 |---|---|
-| Project | ZYBERLANE XR |
+| Project | ZYBERLANE PRISM |
 | Category | Immersive web experiences and extended reality experiments |
 | Type | Original experiment |
 | An experiment by | Zyberlane |
@@ -46,7 +46,7 @@ WebGL and JavaScript, with WebXR where the browser supports it.
 
 ## Live Experience
 
-[Visit Experience](https://zyberlane-xr.vercel.app/)
+[Visit Experience](https://zyberlane-prism.vercel.app/)
 
 Videos are chosen from your own device or a link you provide. Motion and headset features depend on browser and device support.
 
